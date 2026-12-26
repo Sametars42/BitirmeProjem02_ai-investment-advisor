@@ -1,0 +1,1 @@
+# BitirmeProjem02_ai-investment-advisor
