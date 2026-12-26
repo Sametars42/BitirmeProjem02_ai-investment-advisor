@@ -86,9 +86,11 @@ Windows ortamında Python komutu:
 ```
 
 ## Uyarı
+
 Bu proje eğitim, araştırma ve finansal analiz amacıyla geliştirilmiştir. Üretilen tahminler yatırım tavsiyesi değildir ve gelecekteki piyasa hareketlerini garanti etmez.
 
 ## Geliştirici
-Samet Arslan
-AI Investment Advisor — Financial Data Meets Artificial Intelligence.
+
+**Samet Arslan**
+
 **AI Investment Advisor — Financial Data Meets Artificial Intelligence.**
